@@ -1,0 +1,978 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+/* Starting grom the cowrywise color */
+.display{
+    display: flex;
+    gap: 40px;
+    position: sticky;
+    z-index: 1000;
+    margin-top: 20px;
+    top: 0;
+    background-color: white;
+}
+.display a{
+    text-decoration: none;
+    color: #435A7C;
+    margin-top: 20px;
+    font-size: 15px;
+}
+.display img{
+    width: 190px;
+    height: 70px;
+}
+.Login{
+    padding-top:15px;
+    padding-left: 400px;
+    display: flex;
+    gap: 20px;
+}
+.Login a{
+    color:#0067F5;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+.button{
+    width: 150px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: #0067F5;
+    color: white;
+    border: none;
+    font-size: 15px;
+    font-family:Arial, sans-serif;
+    margin-top: -10px;
+}
+
+.hero-section{
+    background-image: url(uploaded\ img.png);
+    height: 500px;
+    background-size: contain;
+}
+
+.watch{
+    text-align: center;
+    font-family:Arial, sans-serif;
+    font-size: 80px;
+    color: #082552;
+    padding-top: 50px;
+    font-weight: 1000px;
+}
+
+.one p{
+ text-align: center;
+ color: #6C82A3;
+ padding-top: 35px;
+ font-size: 21px;
+}
+
+.btn{
+   width: 250px;
+    height: 50px;
+    margin-top: 50px;
+    border-radius: 5px;
+    background-color: #0067F5;
+    color: white;
+    border: none;
+    font-size: 18px;
+    margin-left: 555px;
+    font-family:Arial, sans-serif;
+}
+
+.section{
+  margin-top: 170px;
+  margin-bottom: 20px;
+  border: none;
+  height: 3px;
+  background: aliceblue;
+}
+
+
+
+.grow-section{
+  width:100%;
+  min-height:210px;
+  padding-top: 200px;
+  padding-left: 20px;
+  padding-right: 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:40px;
+}
+
+.grow-title h1{
+  font-size:58px;
+  line-height:0.95;
+  font-weight:400;
+  color:#082b6c;
+  letter-spacing:-3px;
+}
+
+.grow-text{
+  max-width:520px;
+  margin-top:10px;
+}
+
+.grow-text p{
+  font-size:18px;
+  line-height:1.6;
+  color:#1f2f46;
+  font-weight:400;
+}
+
+.grow-btn{
+  margin-top:12px;
+}
+
+.grow-btn a{
+  display:inline-block;
+  background:#1363f4;
+  color:white;
+  text-decoration:none;
+  padding:18px 34px;
+  border-radius:8px;
+  font-size:24px;
+  font-weight:600;
+  box-shadow:0 6px 15px rgba(19,99,244,0.50);
+  transition:0.3s ease;
+}
+
+.grow-btn a:hover{
+  transform:translateY(-3px);
+}
+
+
+/* cards section */
+.cards-section{
+  display:flex;
+  gap:30px;
+  margin-left: 20px;
+  margin-top: 70px;
+}
+
+.cards{
+ width:400px;
+  background:#f2f3f7;
+  border-radius:24px;
+  overflow:hidden;
+  position:relative;
+  padding:20px;
+}
+
+.classin p{
+  font-size:15px;
+  font-weight:500;
+  color:#072c72;
+  margin-bottom:20px;
+}
+.classin img{
+  width:100%;
+  height:280px;
+  object-fit:contain; 
+  display:block;
+}
+
+.classbtn{
+  background:white;
+  border-radius:22px;
+  padding:20px;
+}
+
+.classbtn p{
+font-size:15px;
+  line-height:1.7;
+  color:#70798c;
+}
+
+.section1{
+  margin-top: 120px;
+  margin-bottom: 20px;
+  border: none;
+  height: 3px;
+  background: aliceblue;
+}
+
+.grow-section1{
+  width:100%;
+  min-height:210px;
+  padding-top: 50px;
+  padding-left: 20px;
+  padding-right: 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:40px;
+}
+.toomuch{
+  display:flex;
+  gap:30px;
+  margin-left: 20px;
+  margin-top: 70px;
+}
+
+.toomuch img{
+    width: 440px;
+    height: 610px;
+}
+
+
+.growth{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.divided{
+ background-color: #f2f3f7;
+ width: 350px;
+ border-radius: 20px;
+ height: 290px;
+}
+.divided{
+    padding:30px;
+}
+
+.divided span{
+    color: #6C82A3;
+}
+
+.divided img{
+    /* width: 20px; */
+    object-fit: cover;
+}
+
+.span{
+    color: #0067F5;
+    padding: 30px;
+    font-size: 13px;
+}
+
+.section2{
+  margin-top: 120px;
+  margin-bottom: 20px;
+  border: none;
+  height: 3px;
+  background: aliceblue;
+
+}
+
+.nameit p{
+display: flex;
+justify-content: center;
+padding-top: 70px;
+font-size: 60px
+}
+
+
+/* The blue box menu */
+
+.blue{
+ background-color: #004FFF;
+ padding-top: 110px;
+ margin-top: 70px;
+}
+
+.grow-section2{
+  width:100%;
+  min-height:210px;
+  padding-left: 20px;
+  padding-right: 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:40px;
+}
+
+.grow-title1 h1{
+  font-size:58px;
+  line-height:0.95;
+  font-weight:400;
+  color:white;
+  letter-spacing:-3px;
+}
+
+.grow-text1{
+  max-width:520px;
+  margin-top:10px;
+}
+
+.grow-text1 p{
+  font-size:18px;
+  line-height:1.6;
+  color:white;
+  font-weight:400;
+}
+
+.grow-btn1{
+  margin-top:12px;
+}
+
+.grow-btn1 a{
+  display:inline-block;
+  background:white;
+  color:#122E59;
+  text-decoration:none;
+  padding:18px 34px;
+  border-radius:8px;
+  font-size:15px;
+  font-weight:600;
+  transition:0.20s ease;
+}
+
+.grow-btn1 a:hover{
+  transform:translateY(-3px);
+}
+
+.grow-text1 span{
+    color:#7396FF;
+}
+
+.bluepo p{
+    color: #8bb8f7;
+    padding:30px;
+    font-size: 13px;
+}
+
+.blue img{
+    margin-left: 10px;
+
+}
+
+/* The point of the blue menu */
+
+.grow-sect9{
+  padding-left: 20px;
+  padding-right: 20px;
+  display:flex;
+  margin-top: 200px;
+  gap: 200px;
+}
+
+
+.grow-sect9 h1{
+  font-size:58px;
+  line-height:1.2; 
+  font-weight:400;
+  color:#082552;
+  letter-spacing:-3px;
+}
+
+.grow-sect9 p{
+  font-size:18px;
+  line-height:1.6;
+  color:black;
+  padding-top: 60px;
+}
+
+
+
+/* The starting point for the four moving cards */
+
+.container{
+display: flex;
+align-items: center;
+justify-content: center;
+margin-top: 100px;
+}
+
+.card{
+    width: 320px;
+    height: 380px;
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+    margin-left: -30px;
+    transition: 0.3s;
+    background-color: #ddd;
+ 
+}
+
+.card:hover{
+    transform: translateY(-30px);
+}
+
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* the second card in the settings  */
+.card3{
+    width: 320px;
+    height: 380px;
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+    margin-left: -30px;
+    transition: 0.3s;
+    background-color: #ddd;
+}
+
+.card3 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card3:hover{
+    transform: translateY(-30px);
+}
+
+
+.container2{
+display: flex;
+align-items: center;
+justify-content: center;
+margin-top: 100px;
+}
+
+
+.container3{
+display: flex;
+align-items: center;
+justify-content: center;
+margin-top: -60px;
+}
+
+/* The end point of the four moving cards */
+
+
+
+.nam{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 20px;
+
+}
+.nam span{
+justify-content: center;
+padding-top: 220px;
+font-size: 50px;
+color: #6C82A3;
+}
+
+
+.nam p{
+font-size: 70px;
+align-content: center;
+color: #0067F5;
+}
+
+
+.playstore{
+    margin-top: 50px;
+    margin-left: 10px;
+    display: flex;
+}
+
+.playstore img{
+width: 500px;
+height: 100%;
+}
+
+.template{
+    display: grid;
+    flex-direction: column;
+    grid-template-columns:repeat(4,0.2fr);
+    color: #7A8CA9;
+}
+
+.footer p{
+  font-size:15px;
+  font-weight:700;
+  margin-bottom:20px;
+  color: #302552;
+}
+
+.footer a{
+  display:block;
+  color:#7A8CA9;
+  text-decoration:none;
+  font-size:13px;
+  padding-top:10px;
+  transition:0.3s ease;
+}
+
+.section7{
+  margin-top: 70px;
+  margin-bottom: 20px;
+  border: none;
+  height: 3px;
+  background: aliceblue;
+}
+
+.Nigeria{
+display: flex;
+justify-content: space-between;
+margin-top: 60px;
+}
+
+.Nigeria{
+    font-size: 14px;
+    color: #70798c;
+    padding-left: 30px;
+}
+
+.endingpart p{
+    font-size: 13px;
+    color: #435A7C;
+    line-height: 25px;
+}
+
+.endingpart a{
+    color: #4791F8;
+    text-decoration: none;
+}
+
+.endingpart1{
+    padding-top: 20px;
+    font-size: 13px;
+    color: #435A7C;
+     line-height: 25px;
+}
+
+.gwe{
+    position: fixed;
+    color: #435A7C ;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+}
+
+
+.menu{
+  display:none;
+
+}
+
+
+
+@media screen and (max-width: 480px){
+
+.display{
+    display: flex;
+    gap: 40px;
+    position: sticky;
+    z-index: 1000;
+    margin-top: 20px;
+    top: 0;
+    background-color: white;
+    gap: 200px;
+}
+
+.display a{
+    display: none;
+}
+.display img{
+    width: 190px;
+    height: 70px;
+
+}
+.menu{
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.Login {
+display: none;
+
+}
+  .hero-section{
+    background-size:cover;
+    background-position:center;
+    padding-bottom:80px;
+  }
+
+  .watch{
+    font-size:38px;
+    padding-top:30px;
+  }
+
+  .one p{
+    font-size:16px;
+    line-height:1.6;
+  }
+
+  .btn{
+    width:200px;
+    height:48px;
+    font-size:15px;
+  }
+
+  .section{
+    margin-top:100px;
+  }
+
+  .grow-section,
+  .grow-section1,
+  .grow-section2{
+    padding-top:60px;
+    padding-left:15px;
+    padding-right:15px;
+  }
+
+  .grow-title h1,
+  .grow-title1 h1{
+    font-size:34px;
+    line-height:1.1;
+    text-align: center;
+    padding-left: 67px;
+  }
+
+  .grow-text p,
+  .grow-text1 p{
+    font-size:16px;
+  }
+
+.blue h1{
+  margin-top:0px;
+  padding-left: 100px;
+}
+
+.grow-btn1{
+  margin-bottom: 50px;
+  margin-left: 20px;
+
+}
+  .grow-btn a,
+  .grow-btn1 a{
+    width:70%;
+    text-align:center;
+    margin-left:106px;
+    font-size:18px;
+  }
+
+  .cards{
+    width:100%;
+    padding:15px;
+  }
+
+  .classin img{
+    height:auto;
+  }
+
+  .nameit p{
+    font-size:20px;
+    text-align:center;
+    padding:50px 20px 0;
+  }
+
+  .nam span {
+    font-size: 30px;
+    padding-left: 30px;
+  }
+
+  .nam p {
+    font-size: 40px;
+  }
+
+  .toomuch{
+    margin-left:0;
+    gap:20px;
+  }
+
+  .toomuch img{
+    width:100%;
+  }
+
+  .divided{
+    height:auto;
+    padding:25px;
+  }
+
+  .divided h4{
+    font-size:24px;
+  }
+
+  .grow-sect9{
+    padding:0 15px;
+  }
+
+  .grow-sect9 h1{
+    font-size:36px;
+  }
+
+  .grow-sect9 p{
+    font-size:16px;
+  }
+
+  .container{
+    flex-direction:column;
+    margin-top:50px;
+  }
+
+  .card,
+  .card3{
+    width:90%;
+    height:350px;
+  }
+
+  .nameit2 span{
+    font-size:28px;
+  }
+
+  .nameit2 p{
+    font-size:36px;
+  }
+
+  .playstore{
+    padding:15px;
+  }
+
+  .footer p{
+    font-size:18px;
+  }
+
+  .footer a{
+    font-size:15px;
+  }
+
+  .endingpart,
+  .endingpart1{
+    padding:0 15px;
+  }
+
+  .endingpart p,
+  .endingpart1{
+    font-size:12px;
+    line-height:1.8;
+  }
+
+  .gwe{
+    font-size:12px;
+    padding:10px;
+    text-align:center;
+    flex-direction:column;
+  }
+
+}
+
+
+/* =========================
+   EXTRA SMALL DEVICES
+   ========================= */
+
+@media (max-width: 480px){
+
+  .watch{
+    font-size:30px;
+  }
+
+  .grow-title h1,
+  .grow-title1 h1,
+  .grow-sect9 h1{
+    font-size:28px;
+  }
+
+  .nameit p{
+    font-size:28px;
+  }
+
+  .nameit2 p{
+    font-size:28px;
+  }
+
+  .card,
+  .card3{
+    height:300px;
+  }
+
+  .btn{
+    width:180px;
+    font-size:14px;
+  }
+
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+   ========================= */
+
+/* Large Screens / Desktop */
+@media (max-width: 1200px){
+
+  .btn{
+    margin-left: 0;
+    display:block;
+    margin:50px auto 0;
+  }
+
+  .cards-section{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .cards{
+    width:45%;
+  }
+
+  .toomuch{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .grow-sect9{
+    gap:80px;
+  }
+
+  .playstore{
+    flex-wrap:wrap;
+    gap:40px;
+  }
+
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+   ========================= */
+
+@media (max-width: 992px){
+
+  .hero-section{
+    height:auto;
+    padding-bottom:100px;
+    background-size:cover;
+    background-position:center;
+  }
+
+  .watch{
+    font-size:55px;
+    line-height:1.2;
+    padding:40px 20px 0;
+  }
+
+  .one p{
+    font-size:18px;
+    padding:25px 20px 0;
+  }
+
+  .btn{
+    width:220px;
+    height:50px;
+    font-size:16px;
+  }
+
+  .grow-section,
+  .grow-section1,
+  .grow-section2{
+    flex-direction:column;
+    gap:30px;
+    padding-top:80px;
+  }
+
+  .grow-title h1,
+  .grow-title1 h1,
+  .grow-sect9 h1,
+  .nameit p{
+    font-size:45px;
+    letter-spacing:-1px;
+  }
+
+  .grow-text,
+  .grow-text1{
+    max-width:100%;
+  }
+
+  .cards-section{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .cards{
+    width:90%;
+  }
+
+  .toomuch{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .toomuch img{
+    width:90%;
+    height:auto;
+  }
+
+  .growth{
+    width:90%;
+  }
+
+  .divided{
+    width:100%;
+  }
+
+  .blue img{
+    width:95%;
+    height:auto;
+  }
+
+  .grow-sect9{
+    flex-direction:column;
+    gap:30px;
+    margin-top:120px;
+  }
+
+  .grow-sect9 p{
+    padding-top:0;
+  }
+
+  .container{
+    flex-wrap:wrap;
+    gap:20px;
+  }
+
+  .card,
+  .card3{
+    margin-left:0;
+  }
+
+  .container2,
+  .container3{
+    margin-top:0;
+  }
+
+  .nameit2 span{
+    font-size:40px;
+    text-align:center;
+    padding-top:120px;
+  }
+
+  .nameit2 p{
+    font-size:50px;
+    text-align:center;
+  }
+
+  .playstore{
+    flex-direction:column;
+    align-items:flex-start;
+    padding:20px;
+  }
+
+  .playstore img{
+    width:100%;
+  }
+
+  .template{
+    grid-template-columns:1fr;
+    margin-top:20px;
+  }
+
+  .Nigeria{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .Nigeria img{
+    width:120px;
+  }
+
+}
